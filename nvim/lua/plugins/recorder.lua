@@ -7,10 +7,10 @@ return {
     mapping = {
       startStopRecording = "q",
       playMacro = "Q",
-      switchSlot = "<A-q>",
-      editMacro = "eq",
-      deleteAllMacros = "dq",
-      yankMacro = "yq",
+      switchSlot = "qs",
+      editMacro = "qe",
+      deleteAllMacros = "qd",
+      yankMacro = "qy",
       -- ⚠️ this should be a string you don't use in insert mode during a macro
       addBreakPoint = "##",
     },

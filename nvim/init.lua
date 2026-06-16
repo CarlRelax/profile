@@ -1,5 +1,10 @@
 require("config.options")
 
+-- vim.env.PATH = vim.fn.stdpath("home") .. "/.local/bin:" .. vim.env.PATH
+local docker_path = "/usr/bin"
+if not string.find(vim.env.PATH, docker_path, 1, true) then
+  vim.env.PATH = docker_path .. ":" .. vim.env.PATH
+end
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not (vim.uv or vim.loop).fs_stat(lazypath) then
   local lazyrepo = "https://github.com/folke/lazy.nvim.git"

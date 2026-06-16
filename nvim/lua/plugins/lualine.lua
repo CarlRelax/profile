@@ -200,6 +200,18 @@ local colors = {
       end,
     })
     ins_right({
+      function()
+        local status = require("sidekick.status").cli()
+        return "󱚥 " .. (#status > 1 and #status or "")
+      end,
+      cond = function()
+        return #require("sidekick.status").cli() > 0
+      end,
+      color = function()
+        return "Special"
+      end,
+    })
+    ins_right({
       require("recorder").displaySlots,
     })
     ins_right({
@@ -244,7 +256,6 @@ local colors = {
     ins_right({ "location" })
 
     ins_right({ "progress", color = { fg = colors.fg, gui = "bold" } })
-    ins_right({ require("avante").statusline, color = { fg = colors.fg, gui = "bold" } })
 
     ins_right({
       function()
