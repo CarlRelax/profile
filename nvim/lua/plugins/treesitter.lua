@@ -83,6 +83,7 @@ return {
           auto_attach = true,
         },
         click = true,
+        ignore_servers = { "neocmake" },
       })
     end,
   },
@@ -93,6 +94,13 @@ return {
       "SmiteshP/nvim-navic",
       "MunifTanjim/nui.nvim",
     },
-    opts = { lsp = { auto_attach = true } },
+    opts = {
+      lsp = {
+        auto_attach = true,
+      },
+      ignore_servers = {
+        "neocmake",
+      },
+    },
   },
 }

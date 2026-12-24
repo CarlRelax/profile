@@ -14,7 +14,7 @@ opt.cursorcolumn = false
 -- 禁止自动注释续行
 -- vim.opt.formatoptions:remove({ "c", "r", "o" })
 
-vim.opt.cursorlineopt = "number" -- 只高亮行号，而不是整行
+vim.opt.cursorlineopt = "both" -- 只高亮行号，而不是整行
 opt.expandtab = true -- Use spaces instead of tabs
 opt.fillchars = {
   foldopen = "",
@@ -80,3 +80,4 @@ vim.g.loaded_netrw = 1
 
 -- 禁止加载 netrw 的 plugin 层
 vim.g.loaded_netrwPlugin = 1
+vim.g.ai_cmp = true
